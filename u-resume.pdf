@@ -1,16 +1,48 @@
-%PDF-1.4
+%PDF-1.3
+%‚„œ”
 1 0 obj
-<</Type/Catalog/Pages 2 0 R>>
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
 endobj
 2 0 obj
-<</Type/Pages/Kids[3 0 R]/Count 1>>
+<<
+/Type /Pages
+/Kids [ 3 0 R ]
+/Count 1
+>>
 endobj
 3 0 obj
-<</Type/Page/Parent 2 0 R/MediaBox[0 0 612 792]/Contents 4 0 R/Resources<</Font<</F1 5 0 R/F2 6 0 R/F3 7 0 R>>>>/Annots[9 0 R 10 0 R 11 0 R 12 0 R 13 0 R 14 0 R 15 0 R 16 0 R 17 0 R 18 0 R]>>
+<<
+/Type /Page
+/Parent 2 0 R
+/MediaBox [ 0 0 612 792 ]
+/Contents 25 0 R
+/Resources <<
+/Font <<
+/F1 7 0 R
+/F1-0 8 0 R
+/F2 9 0 R
+/F2-0 10 0 R
+/F3 11 0 R
+/F3-0 12 0 R
+/F4 13 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Annots [ 14 0 R 15 0 R 16 0 R 17 0 R 18 0 R 19 0 R 20 0 R 21 0 R 22 0 R 23 0 R ]
+>>
 endobj
 4 0 obj
-<</Length 7548>>
+[ 5 0 R 6 0 R ]
+endobj
+5 0 obj
+<<
+/Length 6212
+>>
 stream
+q
 BT /F2 22.00 Tf 201.50 736.00 Td (Umang Kumar Dubey) Tj ET
 BT /F3 10.50 Tf 190.97 721.83 Td (Software Engineering Intern | Full Stack AI Developer) Tj ET
 BT /F1 9.70 Tf 38.32 708.17 Td (duumang123@gmail.com) Tj ET
@@ -91,91 +123,1271 @@ BT /F1 10.50 Tf 52.00 262.22 Td (that adjusts mode reliability and safety scores
 BT /F1 10.50 Tf 43.00 248.42 Td (\225) Tj ET
 BT /F1 10.50 Tf 52.00 248.42 Td (Implemented distance-based journey classification \(local to international\) with island and landmass checks that block) Tj ET
 BT /F1 10.50 Tf 52.00 235.82 Td (impossible routes; added Gemini-generated route explanations and a chat assistant with a local rules-based fallback.) Tj ET
-BT /F2 11.50 Tf 36.00 214.67 Td (DEVELOPMENT HIGHLIGHTS) Tj ET
-0.70 w 36.00 211.67 m 576.00 211.67 l S
-BT /F2 11.00 Tf 36.00 191.72 Td () Tj ET
-BT /F1 10.50 Tf 43.00 179.12 Td (\225) Tj ET
-BT /F1 10.50 Tf 52.00 179.12 Td (Independently built and deployed full-stack and frontend web applications on Vercel, from UI implementation to API) Tj ET
-BT /F1 10.50 Tf 52.00 166.52 Td (integration.) Tj ET
-BT /F1 10.50 Tf 43.00 152.72 Td (\225) Tj ET
-BT /F1 10.50 Tf 52.00 152.72 Td (Practiced MySQL and SQL fundamentals; basic understanding of OOP concepts; familiar with HTTP requests and API) Tj ET
-BT /F1 10.50 Tf 52.00 140.12 Td (concepts, and tested APIs using Postman.) Tj ET
-BT /F2 11.50 Tf 36.00 118.97 Td (CERTIFICATIONS) Tj ET
-0.70 w 36.00 115.97 m 576.00 115.97 l S
-BT /F2 11.00 Tf 36.00 96.02 Td (Introduction to Cybersecurity) Tj ET
-BT /F3 10.50 Tf 521.76 96.02 Td (02 July 2026) Tj ET
-BT /F3 10.50 Tf 36.00 83.42 Td (Cisco Networking Academy | Recipient: Umang Kumar Dubey) Tj ET
-BT /F2 11.00 Tf 36.00 65.57 Td (Certificate of Excellence) Tj ET
-BT /F3 10.50 Tf 496.10 65.57 Td (20 November 2026) Tj ET
-BT /F3 10.50 Tf 36.00 52.97 Td (Viksit Bharat Challenge Track \(PPT Round\) | Ministry of Youth Affairs & Sports, Government of India, with Yuva Kalyan and) Tj ET
-BT /F3 10.50 Tf 36.00 40.37 Td (Prantiya Rakshak Dal, Varanasi) Tj ET
+
+Q
+
 endstream
 endobj
-5 0 obj
-<</Type/Font/Subtype/Type1/BaseFont/Times-Roman/Encoding/WinAnsiEncoding>>
-endobj
 6 0 obj
-<</Type/Font/Subtype/Type1/BaseFont/Times-Bold/Encoding/WinAnsiEncoding>>
+<<
+/Length 4088
+>>
+stream
+q
+0.0 0.0 612 792 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+BT
+/F2-0 11.5 Tf
+13.8 TL
+ET
+BT
+1 0 0 1 36 214.67 Tm
+(EDUCATION) Tj
+T*
+ET
+0.7 w
+n
+36 211.67 m
+576 211.67 l
+S
+BT
+/F2-0 11 Tf
+13.2 TL
+ET
+BT
+1 0 0 1 36 191.77 Tm
+(Bachelor of Technology \050B\056Tech\051 in Computer Science and Engineering) Tj
+T*
+ET
+BT
+/F2-0 11 Tf
+13.2 TL
+ET
+BT
+1 0 0 1 467.54 191.77 Tm
+(2025 \226 2029 \050Expected\051) Tj
+T*
+ET
+BT
+/F3-0 10.5 Tf
+12.6 TL
+ET
+BT
+1 0 0 1 36 179.17 Tm
+(Ashoka Institute of Technology and Management\054 Varanasi) Tj
+T*
+ET
+BT
+/F2-0 11.5 Tf
+13.8 TL
+ET
+BT
+1 0 0 1 36 157.97 Tm
+(ACHIEVEMENTS \046 CERTIFICATIONS) Tj
+T*
+ET
+0.7 w
+n
+36 154.97 m
+576 154.97 l
+S
+BT
+/F2-0 11 Tf
+13.2 TL
+ET
+BT
+1 0 0 1 36 135.07 Tm
+(Certificate of Excellence \226 Viksit Bharat Challenge Track \050PPT Round\051) Tj
+T*
+ET
+BT
+/F2-0 11 Tf
+13.2 TL
+ET
+BT
+1 0 0 1 488.627 135.07 Tm
+(20 November 2026) Tj
+T*
+ET
+BT
+/F3-0 10.5 Tf
+12.6 TL
+ET
+BT
+1 0 0 1 36 122.47 Tm
+(Ministry) Tj
+T*
+ET
+BT
+/F3-0 10.5 Tf
+12.6 TL
+ET
+BT
+1 0 0 1 74.2095 122.47 Tm
+(of) Tj
+T*
+ET
+BT
+/F3-0 10.5 Tf
+12.6 TL
+ET
+BT
+1 0 0 1 85.0035 122.47 Tm
+(Youth) Tj
+T*
+ET
+BT
+/F3-0 10.5 Tf
+12.6 TL
+ET
+BT
+1 0 0 1 112.1355 122.47 Tm
+(Affairs) Tj
+T*
+ET
+BT
+/F3-0 10.5 Tf
+12.6 TL
+ET
+BT
+1 0 0 1 143.352 122.47 Tm
+(\046) Tj
+T*
+ET
+BT
+/F3-0 10.5 Tf
+12.6 TL
+ET
+BT
+1 0 0 1 154.146 122.47 Tm
+(Sports\054) Tj
+T*
+ET
+BT
+/F3-0 10.5 Tf
+12.6 TL
+ET
+BT
+1 0 0 1 186.234 122.47 Tm
+(Govt\056) Tj
+T*
+ET
+BT
+/F3-0 10.5 Tf
+12.6 TL
+ET
+BT
+1 0 0 1 211.896 122.47 Tm
+(of) Tj
+T*
+ET
+BT
+/F3-0 10.5 Tf
+12.6 TL
+ET
+BT
+1 0 0 1 222.69 122.47 Tm
+(India) Tj
+T*
+ET
+BT
+/F3-0 10.5 Tf
+12.6 TL
+ET
+BT
+1 0 0 1 247.4805 122.47 Tm
+(\050with) Tj
+T*
+ET
+BT
+/F3-0 10.5 Tf
+12.6 TL
+ET
+BT
+1 0 0 1 271.6935 122.47 Tm
+(Yuva) Tj
+T*
+ET
+BT
+/F3-0 10.5 Tf
+12.6 TL
+ET
+BT
+1 0 0 1 295.3185 122.47 Tm
+(Kalyan) Tj
+T*
+ET
+BT
+/F3-0 10.5 Tf
+12.6 TL
+ET
+BT
+1 0 0 1 328.278 122.47 Tm
+(and) Tj
+T*
+ET
+BT
+/F3-0 10.5 Tf
+12.6 TL
+ET
+BT
+1 0 0 1 346.653 122.47 Tm
+(Prantiya) Tj
+T*
+ET
+BT
+/F3-0 10.5 Tf
+12.6 TL
+ET
+BT
+1 0 0 1 386.028 122.47 Tm
+(Rakshak) Tj
+T*
+ET
+BT
+/F3-0 10.5 Tf
+12.6 TL
+ET
+BT
+1 0 0 1 424.227 122.47 Tm
+(Dal\054) Tj
+T*
+ET
+BT
+/F3-0 10.5 Tf
+12.6 TL
+ET
+BT
+1 0 0 1 445.227 122.47 Tm
+(Varanasi\051) Tj
+T*
+ET
+BT
+/F4 10.5 Tf
+12.6 TL
+ET
+BT
+1 0 0 1 43 109.87 Tm
+<7f> Tj
+T*
+ET
+BT
+/F4 10.5 Tf
+12.6 TL
+ET
+BT
+1 0 0 1 52 109.87 Tm
+(Cleared) Tj
+T*
+ET
+BT
+/F4 10.5 Tf
+12.6 TL
+ET
+BT
+1 0 0 1 87.28 109.87 Tm
+(competitive) Tj
+T*
+ET
+BT
+/F4 10.5 Tf
+12.6 TL
+ET
+BT
+1 0 0 1 139.486 109.87 Tm
+(screening) Tj
+T*
+ET
+BT
+/F4 10.5 Tf
+12.6 TL
+ET
+BT
+1 0 0 1 182.347 109.87 Tm
+(rounds) Tj
+T*
+ET
+BT
+/F4 10.5 Tf
+12.6 TL
+ET
+BT
+1 0 0 1 213.553 109.87 Tm
+(\050Quiz) Tj
+T*
+ET
+BT
+/F4 10.5 Tf
+12.6 TL
+ET
+BT
+1 0 0 1 240.0865 109.87 Tm
+(\046) Tj
+T*
+ET
+BT
+/F4 10.5 Tf
+12.6 TL
+ET
+BT
+1 0 0 1 250.8805 109.87 Tm
+(Essay\051) Tj
+T*
+ET
+BT
+/F4 10.5 Tf
+12.6 TL
+ET
+BT
+1 0 0 1 281.4985 109.87 Tm
+(at) Tj
+T*
+ET
+BT
+/F4 10.5 Tf
+12.6 TL
+ET
+BT
+1 0 0 1 291.7045 109.87 Tm
+(the) Tj
+T*
+ET
+BT
+/F4 10.5 Tf
+12.6 TL
+ET
+BT
+1 0 0 1 307.1605 109.87 Tm
+(District) Tj
+T*
+ET
+BT
+/F4 10.5 Tf
+12.6 TL
+ET
+BT
+1 0 0 1 341.2855 109.87 Tm
+(level) Tj
+T*
+ET
+BT
+/F4 10.5 Tf
+12.6 TL
+ET
+BT
+1 0 0 1 364.3225 109.87 Tm
+(and) Tj
+T*
+ET
+BT
+/F4 10.5 Tf
+12.6 TL
+ET
+BT
+1 0 0 1 382.1095 109.87 Tm
+(qualified) Tj
+T*
+ET
+BT
+/F4 10.5 Tf
+12.6 TL
+ET
+BT
+1 0 0 1 422.062 109.87 Tm
+(as) Tj
+T*
+ET
+BT
+/F4 10.5 Tf
+12.6 TL
+ET
+BT
+1 0 0 1 433.4335 109.87 Tm
+(a) Tj
+T*
+ET
+BT
+/F4 10.5 Tf
+12.6 TL
+ET
+BT
+1 0 0 1 440.7205 109.87 Tm
+(delegate) Tj
+T*
+ET
+BT
+/F4 10.5 Tf
+12.6 TL
+ET
+BT
+1 0 0 1 478.3315 109.87 Tm
+(for) Tj
+T*
+ET
+BT
+/F4 10.5 Tf
+12.6 TL
+ET
+BT
+1 0 0 1 493.1995 109.87 Tm
+(the) Tj
+T*
+ET
+BT
+/F4 10.5 Tf
+12.6 TL
+ET
+BT
+1 0 0 1 508.6555 109.87 Tm
+(State\055level) Tj
+T*
+ET
+BT
+/F4 10.5 Tf
+12.6 TL
+ET
+BT
+1 0 0 1 52 97.27 Tm
+(round) Tj
+T*
+ET
+BT
+/F4 10.5 Tf
+12.6 TL
+ET
+BT
+1 0 0 1 79.1215 97.27 Tm
+(in) Tj
+T*
+ET
+BT
+/F4 10.5 Tf
+12.6 TL
+ET
+BT
+1 0 0 1 89.9155 97.27 Tm
+(Lucknow\056) Tj
+T*
+ET
+BT
+/F2-0 11 Tf
+13.2 TL
+ET
+BT
+1 0 0 1 36 79.42 Tm
+(Introduction to Cybersecurity) Tj
+T*
+ET
+BT
+/F2-0 11 Tf
+13.2 TL
+ET
+BT
+1 0 0 1 517.326 79.42 Tm
+(02 July 2026) Tj
+T*
+ET
+BT
+/F3-0 10.5 Tf
+12.6 TL
+ET
+BT
+1 0 0 1 36 66.82 Tm
+(Cisco Networking Academy) Tj
+T*
+ET
+Q
+
+endstream
 endobj
 7 0 obj
-<</Type/Font/Subtype/Type1/BaseFont/Times-Italic/Encoding/WinAnsiEncoding>>
+<<
+/Type /Font
+/Subtype /Type1
+/BaseFont /Times-Roman
+/Encoding /WinAnsiEncoding
+>>
 endobj
 8 0 obj
-<</Title(Umang Kumar Dubey - Resume)/Author(Umang Kumar Dubey)/Subject(Software Engineering Internship Resume)>>
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
 endobj
 9 0 obj
-<</Type/Annot/Subtype/Link/Border[0 0 0]/Rect[38.32 706.17 139.14 716.88]/A<</S/URI/URI(mailto:duumang123@gmail.com)>>>>
+<<
+/Type /Font
+/Subtype /Type1
+/BaseFont /Times-Bold
+/Encoding /WinAnsiEncoding
+>>
 endobj
 10 0 obj
-<</Type/Annot/Subtype/Link/Border[0 0 0]/Rect[201.22 706.17 293.90 716.88]/A<</S/URI/URI(https://umang-codess.github.io/)>>>>
+<<
+/BaseFont /Times-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
 endobj
 11 0 obj
-<</Type/Annot/Subtype/Link/Border[0 0 0]/Rect[300.69 706.17 402.80 716.88]/A<</S/URI/URI(https://github.com/umang-codess)>>>>
+<<
+/Type /Font
+/Subtype /Type1
+/BaseFont /Times-Italic
+/Encoding /WinAnsiEncoding
+>>
 endobj
 12 0 obj
-<</Type/Annot/Subtype/Link/Border[0 0 0]/Rect[409.59 706.17 573.68 716.88]/A<</S/URI/URI(https://www.linkedin.com/in/umang-dubey-1836b3373)>>>>
+<<
+/BaseFont /Times-Italic
+/Encoding /WinAnsiEncoding
+/Name /F3
+/Subtype /Type1
+/Type /Font
+>>
 endobj
 13 0 obj
-<</Type/Annot/Subtype/Link/Border[0 0 0]/Rect[544.50 543.73 576.00 555.23]/A<</S/URI/URI(https://github.com/umang-codess/dosepacker-smart-tray)>>>>
+<<
+/BaseFont /Times-Roman
+/Encoding /WinAnsiEncoding
+/Name /F4
+/Subtype /Type1
+/Type /Font
+>>
 endobj
 14 0 obj
-<</Type/Annot/Subtype/Link/Border[0 0 0]/Rect[489.62 543.73 537.15 555.23]/A<</S/URI/URI(https://dosepacker-smart-tray-fronted.vercel.app/)>>>>
+<<
+/Type /Annot
+/Subtype /Link
+/Border [ 0 0 0 ]
+/Rect [ 38.32 706.17 139.14 716.88 ]
+/A <<
+/S /URI
+/URI (mailto\072duumang123\100gmail\056com)
+>>
+>>
 endobj
 15 0 obj
-<</Type/Annot/Subtype/Link/Border[0 0 0]/Rect[544.50 434.07 576.00 445.57]/A<</S/URI/URI(https://github.com/umang-codess/findit-lost-and-found)>>>>
+<<
+/Type /Annot
+/Subtype /Link
+/Border [ 0 0 0 ]
+/Rect [ 201.22 706.17 293.9 716.88 ]
+/A <<
+/S /URI
+/URI (https\072\057\057umang\055codess\056github\056io\057)
+>>
+>>
 endobj
 16 0 obj
-<</Type/Annot/Subtype/Link/Border[0 0 0]/Rect[489.62 434.07 537.15 445.57]/A<</S/URI/URI(https://findit-lost-and-found-seven.vercel.app/)>>>>
+<<
+/Type /Annot
+/Subtype /Link
+/Border [ 0 0 0 ]
+/Rect [ 300.69 706.17 402.8 716.88 ]
+/A <<
+/S /URI
+/URI (https\072\057\057github\056com\057umang\055codess)
+>>
+>>
 endobj
 17 0 obj
-<</Type/Annot/Subtype/Link/Border[0 0 0]/Rect[544.50 324.42 576.00 335.92]/A<</S/URI/URI(https://github.com/umang-codess/ContextoMap-AI)>>>>
+<<
+/Type /Annot
+/Subtype /Link
+/Border [ 0 0 0 ]
+/Rect [ 409.59 706.17 573.68 716.88 ]
+/A <<
+/S /URI
+/URI (https\072\057\057www\056linkedin\056com\057in\057umang\055dubey\0551836b3373)
+>>
+>>
 endobj
 18 0 obj
-<</Type/Annot/Subtype/Link/Border[0 0 0]/Rect[489.62 324.42 537.15 335.92]/A<</S/URI/URI(https://contextomap-ai.vercel.app/)>>>>
+<<
+/Type /Annot
+/Subtype /Link
+/Border [ 0 0 0 ]
+/Rect [ 544.5 543.73 576 555.23 ]
+/A <<
+/S /URI
+/URI (https\072\057\057github\056com\057umang\055codess\057dosepacker\055smart\055tray)
+>>
+>>
+endobj
+19 0 obj
+<<
+/Type /Annot
+/Subtype /Link
+/Border [ 0 0 0 ]
+/Rect [ 489.62 543.73 537.15 555.23 ]
+/A <<
+/S /URI
+/URI (https\072\057\057dosepacker\055smart\055tray\055fronted\056vercel\056app\057)
+>>
+>>
+endobj
+20 0 obj
+<<
+/Type /Annot
+/Subtype /Link
+/Border [ 0 0 0 ]
+/Rect [ 544.5 434.07 576 445.57 ]
+/A <<
+/S /URI
+/URI (https\072\057\057github\056com\057umang\055codess\057findit\055lost\055and\055found)
+>>
+>>
+endobj
+21 0 obj
+<<
+/Type /Annot
+/Subtype /Link
+/Border [ 0 0 0 ]
+/Rect [ 489.62 434.07 537.15 445.57 ]
+/A <<
+/S /URI
+/URI (https\072\057\057findit\055lost\055and\055found\055seven\056vercel\056app\057)
+>>
+>>
+endobj
+22 0 obj
+<<
+/Type /Annot
+/Subtype /Link
+/Border [ 0 0 0 ]
+/Rect [ 544.5 324.42 576 335.92 ]
+/A <<
+/S /URI
+/URI (https\072\057\057github\056com\057umang\055codess\057ContextoMap\055AI)
+>>
+>>
+endobj
+23 0 obj
+<<
+/Type /Annot
+/Subtype /Link
+/Border [ 0 0 0 ]
+/Rect [ 489.62 324.42 537.15 335.92 ]
+/A <<
+/S /URI
+/URI (https\072\057\057contextomap\055ai\056vercel\056app\057)
+>>
+>>
+endobj
+24 0 obj
+<<
+/Title (Umang Kumar Dubey \055 Resume)
+/Author (Umang Kumar Dubey)
+/Subject (Software Engineering Internship Resume)
+>>
+endobj
+25 0 obj
+<<
+/Length 11394
+>>
+stream
+q
+BT /F2 22.00 Tf 201.50 736.00 Td (Umang Kumar Dubey) Tj ET
+BT /F3 10.50 Tf 190.97 721.83 Td (Software Engineering Intern | Full Stack AI Developer) Tj ET
+BT /F1 9.70 Tf 38.32 708.17 Td (duumang123@gmail.com) Tj ET
+0.50 w 38.32 706.58 m 139.14 706.58 l S
+BT /F1 9.70 Tf 139.14 708.17 Td ( | ) Tj ET
+BT /F1 9.70 Tf 145.93 708.17 Td (8382076176) Tj ET
+BT /F1 9.70 Tf 194.43 708.17 Td ( | ) Tj ET
+BT /F1 9.70 Tf 201.22 708.17 Td (umang-codess.github.io) Tj ET
+0.50 w 201.22 706.58 m 293.90 706.58 l S
+BT /F1 9.70 Tf 293.90 708.17 Td ( | ) Tj ET
+BT /F1 9.70 Tf 300.69 708.17 Td (github.com/umang-codess) Tj ET
+0.50 w 300.69 706.58 m 402.80 706.58 l S
+BT /F1 9.70 Tf 402.80 708.17 Td ( | ) Tj ET
+BT /F1 9.70 Tf 409.59 708.17 Td (linkedin.com/in/umang-dubey-1836b3373) Tj ET
+0.50 w 409.59 706.58 m 573.68 706.58 l S
+BT /F2 11.50 Tf 36.00 688.23 Td (TECHNICAL SKILLS) Tj ET
+0.70 w 36.00 685.23 m 576.00 685.23 l S
+BT /F2 10.50 Tf 36.00 669.48 Td (Languages: ) Tj ET
+BT /F1 10.50 Tf 90.55 669.48 Td (JavaScript \(ES6+\), TypeScript, Python, C, SQL) Tj ET
+BT /F2 10.50 Tf 36.00 655.83 Td (Frontend: ) Tj ET
+BT /F1 10.50 Tf 84.12 655.83 Td (React.js, HTML5, CSS3, Tailwind CSS, Vite) Tj ET
+BT /F2 10.50 Tf 36.00 642.17 Td (Backend: ) Tj ET
+BT /F1 10.50 Tf 81.21 642.17 Td (Node.js, Express.js) Tj ET
+BT /F2 10.50 Tf 36.00 628.52 Td (Databases: ) Tj ET
+BT /F1 10.50 Tf 87.62 628.52 Td (MySQL) Tj ET
+BT /F2 10.50 Tf 36.00 614.88 Td (APIs & AI Integration: ) Tj ET
+BT /F1 10.50 Tf 143.32 614.88 Td (REST APIs, Gemini API, OpenFDA API, OMDb API, Open-Meteo, OpenStreetMap Nominatim,) Tj ET
+BT /F1 10.50 Tf 143.32 602.27 Td (OpenRouteService, Prompt Engineering) Tj ET
+BT /F2 10.50 Tf 36.00 588.63 Td (Tools & Platforms: ) Tj ET
+BT /F1 10.50 Tf 124.95 588.63 Td (Git, GitHub, Postman, Vercel, Google Cloud Platform, Figma-to-code) Tj ET
+BT /F2 11.50 Tf 36.00 568.67 Td (PROJECTS) Tj ET
+0.70 w 36.00 565.67 m 576.00 565.67 l S
+BT /F2 11.00 Tf 36.00 545.73 Td (DosePacker Smart Tray) Tj ET
+BT /F1 10.50 Tf 544.50 545.73 Td (GitHub) Tj ET
+0.50 w 544.50 544.13 m 576.00 544.13 l S
+BT /F1 10.50 Tf 537.15 545.73 Td ( | ) Tj ET
+BT /F1 10.50 Tf 489.62 545.73 Td (Live Demo) Tj ET
+0.50 w 489.62 544.13 m 537.15 544.13 l S
+BT /F3 10.50 Tf 36.00 533.13 Td (React 19, TypeScript, Tailwind CSS 4, Vite, Node.js, Express, OpenFDA Drug Label API, localStorage) Tj ET
+BT /F1 10.50 Tf 43.00 520.52 Td (\225) Tj ET
+BT 99.92 Tz 52.00 520.52 Td /F4 10.50 Tf (Built a ) Tj /F2-0 10.50 Tf (full-stack medication-dispensing simulation) Tj /F4 10.50 Tf ( where users search ) Tj /F2-0 10.50 Tf (OpenFDA drug labels) Tj /F4 10.50 Tf ( and assign fictional patient) Tj 100 Tz ET
+BT 100.00 Tz 52.00 507.92 Td /F4 10.50 Tf (doses to Morning, Afternoon and Night pouches with generated ) Tj /F2-0 10.50 Tf (batch IDs) Tj /F4 10.50 Tf ( and pending/dispensed tracking.) Tj 100 Tz ET
+BT /F1 10.50 Tf 43.00 494.12 Td (\225) Tj ET
+BT 100.00 Tz 52.00 494.12 Td /F4 10.50 Tf (Wrote an ) Tj /F2-0 10.50 Tf (Express API) Tj /F4 10.50 Tf ( that validates medicine names to keep OpenFDA query operators out, maps label data into a) Tj 100 Tz ET
+BT 100.00 Tz 52.00 481.52 Td /F4 10.50 Tf (consistent schema with fallbacks for missing fields, and returns ) Tj /F2-0 10.50 Tf (400/502 errors) Tj /F4 10.50 Tf ( with a ) Tj /F2-0 10.50 Tf (15-second upstream timeout) Tj /F4 10.50 Tf (.) Tj 100 Tz ET
+BT /F1 10.50 Tf 43.00 467.72 Td (\225) Tj ET
+BT 100.00 Tz 52.00 467.72 Td /F4 10.50 Tf (Implemented ) Tj /F2-0 10.50 Tf (duplicate-generic detection) Tj /F4 10.50 Tf ( that blocks the same patient from receiving one drug across dose slots, and) Tj 100 Tz ET
+BT 100.00 Tz 52.00 455.12 Td /F2-0 10.50 Tf (localStorage persistence) Tj /F4 10.50 Tf ( that validates stored records at runtime.) Tj 100 Tz ET
+BT /F2 11.00 Tf 36.00 436.07 Td (FindIt: Lost and Found) Tj ET
+BT /F1 10.50 Tf 544.50 436.07 Td (GitHub) Tj ET
+0.50 w 544.50 434.47 m 576.00 434.47 l S
+BT /F1 10.50 Tf 537.15 436.07 Td ( | ) Tj ET
+BT /F1 10.50 Tf 489.62 436.07 Td (Live Demo) Tj ET
+0.50 w 489.62 434.47 m 537.15 434.47 l S
+BT /F3 10.50 Tf 36.00 423.47 Td (React 19, Vite 7, Tailwind CSS 4, JavaScript \(JSX\), HTML5, localStorage) Tj ET
+BT /F1 10.50 Tf 43.00 410.87 Td (\225) Tj ET
+BT 100.00 Tz 52.00 410.87 Td /F4 10.50 Tf (Built a ) Tj /F2-0 10.50 Tf (responsive lost-and-found tracker) Tj /F4 10.50 Tf ( where users report lost or found items, search by name, filter by category and) Tj 100 Tz ET
+BT /F1 10.50 Tf 52.00 398.27 Td (status, and mark reports resolved or delete them, with a live dashboard of report counts.) Tj ET
+BT /F1 10.50 Tf 43.00 384.47 Td (\225) Tj ET
+BT 99.06 Tz 52.00 384.47 Td /F4 10.50 Tf (Wrote a ) Tj /F2-0 10.50 Tf (keyword-scoring matcher) Tj /F4 10.50 Tf ( that compares a lost report with open found reports on shared item-name words, category) Tj 100 Tz ET
+BT 100.00 Tz 52.00 371.87 Td /F4 10.50 Tf (and description or location keywords, and shows the ) Tj /F2-0 10.50 Tf (top 5 suggestions) Tj /F4 10.50 Tf (.) Tj 100 Tz ET
+BT /F1 10.50 Tf 43.00 358.07 Td (\225) Tj ET
+BT 100.00 Tz 52.00 358.07 Td /F4 10.50 Tf (Added ) Tj /F2-0 10.50 Tf (controlled-form validation) Tj /F4 10.50 Tf ( with field-level errors \(including future-date checks\), ) Tj /F2-0 10.50 Tf (localStorage persistence) Tj /F4 10.50 Tf ( that) Tj 100 Tz ET
+BT 100.00 Tz 52.00 345.47 Td /F4 10.50 Tf (handles missing or corrupted data, and a ) Tj /F2-0 10.50 Tf (dark mode) Tj /F4 10.50 Tf ( that saves the user's choice.) Tj 100 Tz ET
+BT /F2 11.00 Tf 36.00 326.42 Td (ContextoMap AI) Tj ET
+BT /F1 10.50 Tf 544.50 326.42 Td (GitHub) Tj ET
+0.50 w 544.50 324.82 m 576.00 324.82 l S
+BT /F1 10.50 Tf 537.15 326.42 Td ( | ) Tj ET
+BT /F1 10.50 Tf 489.62 326.42 Td (Live Demo) Tj ET
+0.50 w 489.62 324.82 m 537.15 324.82 l S
+BT /F3 10.50 Tf 36.00 313.82 Td (JavaScript \(ES6+\), HTML5, CSS3, Leaflet, OpenStreetMap Nominatim, Open-Meteo, OpenRouteService, Gemini 2.5 Flash) Tj ET
+BT /F1 10.50 Tf 43.00 301.22 Td (\225) Tj ET
+BT 100.00 Tz 52.00 301.22 Td /F4 10.50 Tf (Built a ) Tj /F2-0 10.50 Tf (client-side mobility intelligence platform) Tj /F4 10.50 Tf ( that ranks transit options on ) Tj /F2-0 10.50 Tf (six metrics) Tj /F4 10.50 Tf ( \(safety, comfort, reliability,) Tj 100 Tz ET
+BT /F1 10.50 Tf 52.00 288.62 Td (sustainability, speed, cost\), weighted by five commuter personas and re-ranked instantly without refetching API data.) Tj ET
+BT /F1 10.50 Tf 43.00 274.82 Td (\225) Tj ET
+BT 98.07 Tz 52.00 274.82 Td /F4 10.50 Tf (Integrated ) Tj /F2-0 10.50 Tf (Nominatim geocoding) Tj /F4 10.50 Tf ( with disambiguation prompts, ) Tj /F2-0 10.50 Tf (Haversine distance fallback) Tj /F4 10.50 Tf (, and live ) Tj /F2-0 10.50 Tf (Open-Meteo weather) Tj 100 Tz ET
+BT /F1 10.50 Tf 52.00 262.22 Td (that adjusts mode reliability and safety scores for rain and high wind.) Tj ET
+BT /F1 10.50 Tf 43.00 248.42 Td (\225) Tj ET
+BT 100.00 Tz 52.00 248.42 Td /F4 10.50 Tf (Implemented ) Tj /F2-0 10.50 Tf (distance-based journey classification) Tj /F4 10.50 Tf ( \(local to international\) with island and landmass checks that block) Tj 100 Tz ET
+BT 100.00 Tz 52.00 235.82 Td /F4 10.50 Tf (impossible routes; added ) Tj /F2-0 10.50 Tf (Gemini-generated route explanations) Tj /F4 10.50 Tf ( and a chat assistant with a local ) Tj /F2-0 10.50 Tf (rules-based fallback) Tj /F4 10.50 Tf (.) Tj 100 Tz ET
+
+Q
+q
+0.0 0.0 612 792 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+BT
+/F2-0 11.5 Tf
+13.8 TL
+ET
+BT
+1 0 0 1 36 214.67 Tm
+(EDUCATION) Tj
+T*
+ET
+0.7 w
+n
+36 211.67 m
+576 211.67 l
+S
+BT
+/F2-0 11 Tf
+13.2 TL
+ET
+BT
+1 0 0 1 36 191.77 Tm
+(Bachelor of Technology \050B\056Tech\051 in Computer Science and Engineering) Tj
+T*
+ET
+BT
+/F2-0 11 Tf
+13.2 TL
+ET
+BT
+1 0 0 1 467.54 191.77 Tm
+(2025 \226 2029 \050Expected\051) Tj
+T*
+ET
+BT
+/F3-0 10.5 Tf
+12.6 TL
+ET
+BT
+1 0 0 1 36 179.17 Tm
+(Ashoka Institute of Technology and Management\054 Varanasi) Tj
+T*
+ET
+BT
+/F2-0 11.5 Tf
+13.8 TL
+ET
+BT
+1 0 0 1 36 157.97 Tm
+(ACHIEVEMENTS \046 CERTIFICATIONS) Tj
+T*
+ET
+0.7 w
+n
+36 154.97 m
+576 154.97 l
+S
+BT
+/F2-0 11 Tf
+13.2 TL
+ET
+BT
+1 0 0 1 36 135.07 Tm
+(Certificate of Excellence \226 Viksit Bharat Challenge Track \050PPT Round\051) Tj
+T*
+ET
+BT
+/F2-0 11 Tf
+13.2 TL
+ET
+BT
+1 0 0 1 488.627 135.07 Tm
+(20 November 2026) Tj
+T*
+ET
+BT
+/F3-0 10.5 Tf
+12.6 TL
+ET
+BT
+1 0 0 1 36 122.47 Tm
+(Ministry) Tj
+T*
+ET
+BT
+/F3-0 10.5 Tf
+12.6 TL
+ET
+BT
+1 0 0 1 74.2095 122.47 Tm
+(of) Tj
+T*
+ET
+BT
+/F3-0 10.5 Tf
+12.6 TL
+ET
+BT
+1 0 0 1 85.0035 122.47 Tm
+(Youth) Tj
+T*
+ET
+BT
+/F3-0 10.5 Tf
+12.6 TL
+ET
+BT
+1 0 0 1 112.1355 122.47 Tm
+(Affairs) Tj
+T*
+ET
+BT
+/F3-0 10.5 Tf
+12.6 TL
+ET
+BT
+1 0 0 1 143.352 122.47 Tm
+(\046) Tj
+T*
+ET
+BT
+/F3-0 10.5 Tf
+12.6 TL
+ET
+BT
+1 0 0 1 154.146 122.47 Tm
+(Sports\054) Tj
+T*
+ET
+BT
+/F3-0 10.5 Tf
+12.6 TL
+ET
+BT
+1 0 0 1 186.234 122.47 Tm
+(Govt\056) Tj
+T*
+ET
+BT
+/F3-0 10.5 Tf
+12.6 TL
+ET
+BT
+1 0 0 1 211.896 122.47 Tm
+(of) Tj
+T*
+ET
+BT
+/F3-0 10.5 Tf
+12.6 TL
+ET
+BT
+1 0 0 1 222.69 122.47 Tm
+(India) Tj
+T*
+ET
+BT
+/F3-0 10.5 Tf
+12.6 TL
+ET
+BT
+1 0 0 1 247.4805 122.47 Tm
+(\050with) Tj
+T*
+ET
+BT
+/F3-0 10.5 Tf
+12.6 TL
+ET
+BT
+1 0 0 1 271.6935 122.47 Tm
+(Yuva) Tj
+T*
+ET
+BT
+/F3-0 10.5 Tf
+12.6 TL
+ET
+BT
+1 0 0 1 295.3185 122.47 Tm
+(Kalyan) Tj
+T*
+ET
+BT
+/F3-0 10.5 Tf
+12.6 TL
+ET
+BT
+1 0 0 1 328.278 122.47 Tm
+(and) Tj
+T*
+ET
+BT
+/F3-0 10.5 Tf
+12.6 TL
+ET
+BT
+1 0 0 1 346.653 122.47 Tm
+(Prantiya) Tj
+T*
+ET
+BT
+/F3-0 10.5 Tf
+12.6 TL
+ET
+BT
+1 0 0 1 386.028 122.47 Tm
+(Rakshak) Tj
+T*
+ET
+BT
+/F3-0 10.5 Tf
+12.6 TL
+ET
+BT
+1 0 0 1 424.227 122.47 Tm
+(Dal\054) Tj
+T*
+ET
+BT
+/F3-0 10.5 Tf
+12.6 TL
+ET
+BT
+1 0 0 1 445.227 122.47 Tm
+(Varanasi\051) Tj
+T*
+ET
+BT
+/F4 10.5 Tf
+12.6 TL
+ET
+BT
+1 0 0 1 43 109.87 Tm
+<7f> Tj
+T*
+ET
+BT
+/F4 10.5 Tf
+12.6 TL
+ET
+BT
+1 0 0 1 52 109.87 Tm
+(Cleared) Tj
+T*
+ET
+BT
+/F4 10.5 Tf
+12.6 TL
+ET
+BT
+1 0 0 1 87.28 109.87 Tm
+(competitive) Tj
+T*
+ET
+BT
+/F4 10.5 Tf
+12.6 TL
+ET
+BT
+1 0 0 1 139.486 109.87 Tm
+(screening) Tj
+T*
+ET
+BT
+/F4 10.5 Tf
+12.6 TL
+ET
+BT
+1 0 0 1 182.347 109.87 Tm
+(rounds) Tj
+T*
+ET
+BT
+/F4 10.5 Tf
+12.6 TL
+ET
+BT
+1 0 0 1 213.553 109.87 Tm
+(\050Quiz) Tj
+T*
+ET
+BT
+/F4 10.5 Tf
+12.6 TL
+ET
+BT
+1 0 0 1 240.0865 109.87 Tm
+(\046) Tj
+T*
+ET
+BT
+/F4 10.5 Tf
+12.6 TL
+ET
+BT
+1 0 0 1 250.8805 109.87 Tm
+(Essay\051) Tj
+T*
+ET
+BT
+/F4 10.5 Tf
+12.6 TL
+ET
+BT
+1 0 0 1 281.4985 109.87 Tm
+(at) Tj
+T*
+ET
+BT
+/F4 10.5 Tf
+12.6 TL
+ET
+BT
+1 0 0 1 291.7045 109.87 Tm
+(the) Tj
+T*
+ET
+BT
+/F4 10.5 Tf
+12.6 TL
+ET
+BT
+1 0 0 1 307.1605 109.87 Tm
+(District) Tj
+T*
+ET
+BT
+/F4 10.5 Tf
+12.6 TL
+ET
+BT
+1 0 0 1 341.2855 109.87 Tm
+(level) Tj
+T*
+ET
+BT
+/F4 10.5 Tf
+12.6 TL
+ET
+BT
+1 0 0 1 364.3225 109.87 Tm
+(and) Tj
+T*
+ET
+BT
+/F4 10.5 Tf
+12.6 TL
+ET
+BT
+1 0 0 1 382.1095 109.87 Tm
+(qualified) Tj
+T*
+ET
+BT
+/F4 10.5 Tf
+12.6 TL
+ET
+BT
+1 0 0 1 422.062 109.87 Tm
+(as) Tj
+T*
+ET
+BT
+/F4 10.5 Tf
+12.6 TL
+ET
+BT
+1 0 0 1 433.4335 109.87 Tm
+(a) Tj
+T*
+ET
+BT
+/F4 10.5 Tf
+12.6 TL
+ET
+BT
+1 0 0 1 440.7205 109.87 Tm
+(delegate) Tj
+T*
+ET
+BT
+/F4 10.5 Tf
+12.6 TL
+ET
+BT
+1 0 0 1 478.3315 109.87 Tm
+(for) Tj
+T*
+ET
+BT
+/F4 10.5 Tf
+12.6 TL
+ET
+BT
+1 0 0 1 493.1995 109.87 Tm
+(the) Tj
+T*
+ET
+BT
+/F4 10.5 Tf
+12.6 TL
+ET
+BT
+1 0 0 1 508.6555 109.87 Tm
+(State\055level) Tj
+T*
+ET
+BT
+/F4 10.5 Tf
+12.6 TL
+ET
+BT
+1 0 0 1 52 97.27 Tm
+(round) Tj
+T*
+ET
+BT
+/F4 10.5 Tf
+12.6 TL
+ET
+BT
+1 0 0 1 79.1215 97.27 Tm
+(in) Tj
+T*
+ET
+BT
+/F4 10.5 Tf
+12.6 TL
+ET
+BT
+1 0 0 1 89.9155 97.27 Tm
+(Lucknow\056) Tj
+T*
+ET
+BT
+/F2-0 11 Tf
+13.2 TL
+ET
+BT
+1 0 0 1 36 79.42 Tm
+(Introduction to Cybersecurity) Tj
+T*
+ET
+BT
+/F2-0 11 Tf
+13.2 TL
+ET
+BT
+1 0 0 1 517.326 79.42 Tm
+(02 July 2026) Tj
+T*
+ET
+BT
+/F3-0 10.5 Tf
+12.6 TL
+ET
+BT
+1 0 0 1 36 66.82 Tm
+(Cisco Networking Academy) Tj
+T*
+ET
+Q
+
+endstream
 endobj
 xref
-0 19
+0 26
 0000000000 65535 f 
-0000000009 00000 n 
-0000000054 00000 n 
-0000000105 00000 n 
-0000000312 00000 n 
-0000007909 00000 n 
-0000007999 00000 n 
-0000008088 00000 n 
-0000008179 00000 n 
-0000008307 00000 n 
-0000008443 00000 n 
-0000008585 00000 n 
-0000008727 00000 n 
-0000008887 00000 n 
-0000009051 00000 n 
-0000009211 00000 n 
-0000009375 00000 n 
-0000009533 00000 n 
-0000009690 00000 n 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000123 00000 n 
+0000000452 00000 n 
+0000000483 00000 n 
+0000006747 00000 n 
+0000010887 00000 n 
+0000010986 00000 n 
+0000011093 00000 n 
+0000011191 00000 n 
+0000011300 00000 n 
+0000011401 00000 n 
+0000011512 00000 n 
+0000011622 00000 n 
+0000011788 00000 n 
+0000011970 00000 n 
+0000012149 00000 n 
+0000012356 00000 n 
+0000012563 00000 n 
+0000012770 00000 n 
+0000012980 00000 n 
+0000013188 00000 n 
+0000013385 00000 n 
+0000013571 00000 n 
+0000013710 00000 n 
 trailer
-<</Size 19/Root 1 0 R/Info 8 0 R>>
+<<
+/Size 26
+/Root 1 0 R
+/Info 24 0 R
+>>
 startxref
-9835
+25158
 %%EOF
